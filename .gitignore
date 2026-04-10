@@ -1,0 +1,45 @@
+# Virtual environment
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Models
+*.pth
+*.pt
+*.h5
+
+# Data
+data/
+Samples/
+
+# OS files
+.DS_Store
+
+# Large binaries
+*.dll
+
+# Temp files
+static/temp/
+
+# PDFs
+*.pdf
+
+# Jupyter temp
+.virtual_documents/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
+
+# Mac / Windows junk
+Thumbs.db
